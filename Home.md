@@ -17,7 +17,7 @@ Welcome to the Dust Wiki! Here, you’ll discover everything you need to know ab
 
 
 ### Table of contents
-- [Getting started](Getting-Started-&-Testing)
+- [Getting started](Getting-started)
 - [Tech](Tech)
 - [Contributing](Contributing)
 - [Feedback and support](Feedback-and-Support)
