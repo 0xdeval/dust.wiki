@@ -21,4 +21,3 @@ Welcome to the Dust Wiki! Here, you’ll discover everything you need to know ab
 - [Tech](Tech)
 - [Contributing](Contributing)
 - [Feedback and support](Feedback-and-Support)
-- [License](License)
